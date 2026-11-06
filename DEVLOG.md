@@ -22,3 +22,6 @@ A fast-forward merge in Git occurs when you merge one branch into another, and t
 
 **3. Why should a virtual environment never be committed?**
 A virtual environment holds the library files and compiled python files which includes thousands of text files. They contribute heavily to the repository size and make it complex. On top, the environment files are not portable because they contain absolute path to the local directory in which they were created on. A simple requirement file can download and build same dependencies using a pip install command.
+
+
+Came across a git branch conflict where an accidental commit saved files in the new brnach. Files were safe. Deleted the accidentaly created main branch. The new branch was pushed to remote, a pull request was created, remote was merged and finally local was updated.
